@@ -1,5 +1,7 @@
 import { FileCheck, Wrench, Eye, HeartHandshake } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import accessControlImage from "@/assets/access-control.jpg";
+import monitoringImage from "@/assets/monitoring-dashboard.jpg";
 
 const Services = () => {
   const services = [
@@ -53,6 +55,30 @@ const Services = () => {
           <p className="text-xl text-foreground/80">
             Oferecemos soluções completas em segurança eletrônica e tecnologia, do planejamento à manutenção.
           </p>
+        </div>
+
+        {/* Imagens ilustrativas */}
+        <div className="grid md:grid-cols-2 gap-8 mb-12">
+          <div className="relative rounded-lg overflow-hidden shadow-lg">
+            <img 
+              src={accessControlImage} 
+              alt="Controle de acesso biométrico" 
+              className="w-full h-64 object-cover"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-background/90 to-transparent flex items-end">
+              <p className="p-4 text-lg font-semibold text-foreground">Controle de acesso inteligente</p>
+            </div>
+          </div>
+          <div className="relative rounded-lg overflow-hidden shadow-lg">
+            <img 
+              src={monitoringImage} 
+              alt="Monitoramento e análise" 
+              className="w-full h-64 object-cover"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-background/90 to-transparent flex items-end">
+              <p className="p-4 text-lg font-semibold text-foreground">Monitoramento 24/7</p>
+            </div>
+          </div>
         </div>
 
         <div className="grid md:grid-cols-2 gap-8">
