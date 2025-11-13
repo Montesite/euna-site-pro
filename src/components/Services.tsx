@@ -2,6 +2,8 @@ import { FileCheck, Wrench, Eye, HeartHandshake } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import accessSystemImage from "@/assets/access-system.jpg";
 import monitoringImage from "@/assets/monitoring-dashboard.jpg";
+import alarmPanelImage from "@/assets/alarm-panel.jpg";
+import dvrSystemImage from "@/assets/dvr-system.jpg";
 
 const Services = () => {
   const services = [
@@ -58,25 +60,45 @@ const Services = () => {
         </div>
 
         {/* Imagens ilustrativas */}
-        <div className="grid md:grid-cols-2 gap-8 mb-12">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
           <div className="relative rounded-lg overflow-hidden shadow-lg">
             <img 
               src={accessSystemImage} 
               alt="Controle de acesso biométrico" 
-              className="w-full h-64 object-cover"
+              className="w-full h-48 object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-background/90 to-transparent flex items-end">
-              <p className="p-4 text-lg font-semibold text-foreground">Controle de acesso inteligente</p>
+              <p className="p-4 text-sm font-semibold text-foreground">Controle de acesso</p>
             </div>
           </div>
           <div className="relative rounded-lg overflow-hidden shadow-lg">
             <img 
               src={monitoringImage} 
               alt="Monitoramento e análise" 
-              className="w-full h-64 object-cover"
+              className="w-full h-48 object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-background/90 to-transparent flex items-end">
-              <p className="p-4 text-lg font-semibold text-foreground">Monitoramento 24/7</p>
+              <p className="p-4 text-sm font-semibold text-foreground">Monitoramento 24/7</p>
+            </div>
+          </div>
+          <div className="relative rounded-lg overflow-hidden shadow-lg">
+            <img 
+              src={alarmPanelImage} 
+              alt="Central de alarmes" 
+              className="w-full h-48 object-cover"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-background/90 to-transparent flex items-end">
+              <p className="p-4 text-sm font-semibold text-foreground">Sistemas de alarme</p>
+            </div>
+          </div>
+          <div className="relative rounded-lg overflow-hidden shadow-lg">
+            <img 
+              src={dvrSystemImage} 
+              alt="Gravadores DVR" 
+              className="w-full h-48 object-cover"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-background/90 to-transparent flex items-end">
+              <p className="p-4 text-sm font-semibold text-foreground">Gravação digital</p>
             </div>
           </div>
         </div>

@@ -1,5 +1,7 @@
 import { Phone, Mail, MapPin, Clock, Instagram } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
+import serverRackImage from "@/assets/server-rack.jpg";
+import networkCablesImage from "@/assets/network-cables.jpg";
 
 const Contact = () => {
   const contactInfo = [
@@ -44,6 +46,30 @@ const Contact = () => {
           <p className="text-xl text-foreground/80">
             Estamos prontos para atender suas necessidades em segurança eletrônica e tecnologia.
           </p>
+        </div>
+
+        {/* Imagens ilustrativas */}
+        <div className="grid md:grid-cols-2 gap-6 mb-12">
+          <div className="relative rounded-lg overflow-hidden shadow-lg">
+            <img 
+              src={serverRackImage} 
+              alt="Infraestrutura de servidores" 
+              className="w-full h-64 object-cover"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-background/90 to-transparent flex items-end">
+              <p className="p-4 text-lg font-semibold text-foreground">Infraestrutura robusta</p>
+            </div>
+          </div>
+          <div className="relative rounded-lg overflow-hidden shadow-lg">
+            <img 
+              src={networkCablesImage} 
+              alt="Cabeamento estruturado" 
+              className="w-full h-64 object-cover"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-background/90 to-transparent flex items-end">
+              <p className="p-4 text-lg font-semibold text-foreground">Cabeamento profissional</p>
+            </div>
+          </div>
         </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
