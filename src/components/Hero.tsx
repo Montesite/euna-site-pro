@@ -24,7 +24,7 @@ const Hero = () => {
         className="absolute inset-0 bg-cover bg-center"
         style={{ backgroundImage: `url(${heroImage})` }}
       >
-        <div className="absolute inset-0 bg-gradient-to-r from-background/95 via-background/90 to-background/70"></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-background/80 via-background/70 to-background/50"></div>
       </div>
 
       {/* Content */}
