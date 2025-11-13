@@ -1,7 +1,7 @@
 import { Check } from "lucide-react";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import technicianImage from "@/assets/technician-work.jpg";
+import equipmentImage from "@/assets/equipment-installation.jpg";
 
 const Plans = () => {
   const plans = [
@@ -89,17 +89,17 @@ const Plans = () => {
         {/* Imagem ilustrativa */}
         <div className="relative rounded-lg overflow-hidden shadow-lg mb-12 max-w-4xl mx-auto">
           <img 
-            src={technicianImage} 
-            alt="Técnico especializado em instalação" 
+            src={equipmentImage} 
+            alt="Equipamentos de segurança profissionais" 
             className="w-full h-80 object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-background/95 to-background/60 flex items-center">
             <div className="p-8 md:p-12">
               <h3 className="text-2xl md:text-3xl font-bold mb-4 text-foreground">
-                Equipe técnica especializada
+                Equipamentos de última geração
               </h3>
               <p className="text-lg text-foreground/80">
-                Profissionais certificados com experiência em instalação, configuração e manutenção de sistemas de segurança eletrônica.
+                Utilizamos tecnologia de ponta em todos os nossos projetos, garantindo máxima eficiência e segurança nos sistemas instalados.
               </p>
             </div>
           </div>

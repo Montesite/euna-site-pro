@@ -1,6 +1,6 @@
 import { FileCheck, Wrench, Eye, HeartHandshake } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import accessControlImage from "@/assets/access-control.jpg";
+import accessSystemImage from "@/assets/access-system.jpg";
 import monitoringImage from "@/assets/monitoring-dashboard.jpg";
 
 const Services = () => {
@@ -61,7 +61,7 @@ const Services = () => {
         <div className="grid md:grid-cols-2 gap-8 mb-12">
           <div className="relative rounded-lg overflow-hidden shadow-lg">
             <img 
-              src={accessControlImage} 
+              src={accessSystemImage} 
               alt="Controle de acesso biométrico" 
               className="w-full h-64 object-cover"
             />
