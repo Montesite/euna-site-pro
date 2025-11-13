@@ -1,6 +1,7 @@
 import { Check } from "lucide-react";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
+import technicianImage from "@/assets/technician-work.jpg";
 
 const Plans = () => {
   const plans = [
@@ -83,6 +84,25 @@ const Plans = () => {
           <p className="text-xl text-foreground/80">
             Escolha o plano ideal para suas necessidades de segurança e monitoramento.
           </p>
+        </div>
+
+        {/* Imagem ilustrativa */}
+        <div className="relative rounded-lg overflow-hidden shadow-lg mb-12 max-w-4xl mx-auto">
+          <img 
+            src={technicianImage} 
+            alt="Técnico especializado em instalação" 
+            className="w-full h-80 object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-background/95 to-background/60 flex items-center">
+            <div className="p-8 md:p-12">
+              <h3 className="text-2xl md:text-3xl font-bold mb-4 text-foreground">
+                Equipe técnica especializada
+              </h3>
+              <p className="text-lg text-foreground/80">
+                Profissionais certificados com experiência em instalação, configuração e manutenção de sistemas de segurança eletrônica.
+              </p>
+            </div>
+          </div>
         </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">

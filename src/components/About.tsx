@@ -1,5 +1,6 @@
 import { Shield, Target, Users, Lightbulb, TrendingUp } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
+import securityImage from "@/assets/security-cameras.jpg";
 
 const About = () => {
   const commitments = [
@@ -33,13 +34,22 @@ const About = () => {
   return (
     <section id="sobre" className="py-20 bg-muted">
       <div className="container mx-auto px-4">
-        <div className="max-w-4xl mx-auto text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold mb-6 text-foreground">
-            Nossa missão
-          </h2>
-          <p className="text-xl text-foreground/80 leading-relaxed">
-            Pesquisar, desenvolver e implantar soluções inteligentes e conectadas em segurança eletrônica e informática, entregando resultados com qualidade, eficácia e alto valor agregado.
-          </p>
+        <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
+          <div>
+            <h2 className="text-4xl md:text-5xl font-bold mb-6 text-foreground">
+              Nossa missão
+            </h2>
+            <p className="text-xl text-foreground/80 leading-relaxed">
+              Pesquisar, desenvolver e implantar soluções inteligentes e conectadas em segurança eletrônica e informática, entregando resultados com qualidade, eficácia e alto valor agregado.
+            </p>
+          </div>
+          <div className="relative">
+            <img 
+              src={securityImage} 
+              alt="Sistemas de segurança CFTV" 
+              className="rounded-lg shadow-lg w-full h-auto object-cover"
+            />
+          </div>
         </div>
 
         <div className="mb-16">
