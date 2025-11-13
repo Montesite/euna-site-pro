@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Phone, Mail } from "lucide-react";
-import heroImage from "@/assets/hero-security.jpg";
+import heroImage from "@/assets/hero-background.jpg";
 
 const Hero = () => {
   const scrollToContact = () => {
